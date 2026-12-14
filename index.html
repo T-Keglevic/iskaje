@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iskaje · pretraga starih zagorskih knjiga</title>
+<meta name="description" content="Pretraživanje OCR teksta starih knjiga o Krapini i Zagorju: Vitezović 1696, Janković 1898, Ortner 1899, Kronika kotara Krapina 1960. Svaki pogodak označen na snimci stranice.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='6' height='23' rx='1' fill='%23a8740f'/%3E%3Crect x='10' y='3' width='6' height='25' rx='1' fill='%231f3d7a'/%3E%3Crect x='17' y='6' width='6' height='22' rx='1' fill='%23b3122e'/%3E%3Crect x='24' y='4' width='5' height='24' rx='1' fill='%232f6b3a'/%3E%3Crect x='1' y='28' width='30' height='3' fill='%236b4a2b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="band">
+ <div class="wrap top">
+  <div>
+   <p class="eyebrow">Iskaje <button type="button" class="ghost sm" id="infoBtn">Kako pretraživati</button></p>
+   <h1>Pretraga starih zagorskih knjiga</h1>
+   <p class="lead">Pretražuje strojno prepoznat (OCR) tekst knjiga o Krapini i Zagorju. Tekst ima pogrešaka, pa slobodnije razine hvataju i krivo pročitane riječi. Svaki pogodak vodi na snimku stranice, gdje je riječ označena.</p>
+   <form id="f" role="search" autocomplete="off">
+    <div class="qrow">
+     <input id="q" type="search" spellcheck="false" placeholder='npr.  Krapina   "Gajev dom"   ugljen*   Trakošćan' aria-label="Pojam za pretragu">
+     <button class="go" type="submit">Traži</button>
+    </div>
+    <fieldset class="levels">
+     <legend>Preciznost</legend>
+     <label><input type="radio" name="level" value="0"><span><b>Točno</b><small>riječ kako je otisnuta</small></span></label>
+     <label><input type="radio" name="level" value="1" checked><span><b>Oblici i pravopis</b><small>padeži, kvačice, stari pravopis</small></span></label>
+     <label><input type="radio" name="level" value="2"><span><b>Tolerantno</b><small>i vjerojatne OCR greške</small></span></label>
+     <label><input type="radio" name="level" value="3"><span><b>Slobodno</b><small>slične i spojene riječi</small></span></label>
+    </fieldset>
+    <div class="opts">
+     <label>Poredak <select id="sort"><option value="knjiga">po knjigama i stranicama</option><option value="najbolji">najbolji pogodci prvo</option></select></label>
+     <label>Kontekst <select id="ctx"><option value="0">samo redak</option><option value="1" selected>±1 redak</option><option value="2">±2 retka</option><option value="4">±4 retka</option></select></label>
+     <label title="Bez ovoga riječi upita moraju biti najviše 30 riječi jedna od druge"><input id="any" type="checkbox"> riječi bilo gdje na stranici</label>
+    </div>
+   </form>
+  </div>
+  <div class="shelfbox">
+   <div class="shelf" id="shelf" role="group" aria-label="Knjige u pretrazi"></div>
+   <p>Klik na hrbat uključuje ili isključuje knjigu. Broj je broj stranica s pogotkom.</p>
+  </div>
+ </div>
+</header>
+
+<main class="band" style="padding-top:0">
+ <div class="wrap">
+  <div id="status" class="status" aria-live="polite"><p class="msg">Učitavam tekst knjiga…</p></div>
+  <div id="results"></div>
+  <div id="more"></div>
+ </div>
+</main>
+
+<footer class="band foot">
+ <div class="wrap">
+  <h2>Knjige</h2>
+  <div class="books" id="books"></div>
+  <p>Tekst je strojno prepoznat (Tesseract OCR) i nije ručno ispravljen, pa navode uvijek provjerite na snimci.
+   Snimke NSK su javno dobro (Digitalne zbirke Nacionalne i sveučilišne knjižnice u Zagrebu).
+   Fotografije Kronike kotara Krapina snimljene su 2016.</p>
+ </div>
+</footer>
+
+<!-- pregled stranice -->
+<div id="viewer" class="viewer" hidden role="dialog" aria-modal="true" aria-label="Pregled stranice">
+ <div class="vbar">
+  <button type="button" class="ghost sm" id="vPrev" aria-label="Prethodna stranica" title="Prethodna stranica (←)">◀</button>
+  <div class="vtitle"><span id="vTitle"></span><small id="vSub"></small></div>
+  <button type="button" class="ghost sm" id="vNext" aria-label="Sljedeća stranica" title="Sljedeća stranica (→)">▶</button>
+  <span class="vgroup" id="vHitGroup">
+   <button type="button" class="ghost sm" id="vHitPrev" aria-label="Prethodni pogodak" title="Prethodni pogodak">↑</button>
+   <span class="lbl" id="vHitInfo"></span>
+   <button type="button" class="ghost sm" id="vHitNext" aria-label="Sljedeći pogodak" title="Sljedeći pogodak">↓</button>
+  </span>
+  <span class="vgroup">
+   <button type="button" class="ghost sm" id="vZoomOut" aria-label="Smanji snimku">−</button>
+   <span class="lbl" id="vZoomInfo">100%</span>
+   <button type="button" class="ghost sm" id="vZoomIn" aria-label="Povećaj snimku">+</button>
+  </span>
+  <form class="vgroup" id="vGoto">
+   <input id="vGotoInput" placeholder="str." inputmode="numeric" aria-label="Idi na stranicu knjige">
+   <button type="submit" class="ghost sm">Idi</button>
+  </form>
+  <span class="vspacer"></span>
+  <button type="button" class="ghost sm" id="vCopySel" title="Kopira označeni tekst iz desnog stupca (ili trenutni pogodak) s navodom izvora">Kopiraj ulomak</button>
+  <button type="button" class="ghost sm hide-sm" id="vCite">Kopiraj citat</button>
+  <a class="ghost sm hide-sm" id="vSrc" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px"></a>
+  <button type="button" class="sm vbtn" id="vClose" aria-label="Zatvori pregled">✕ Zatvori</button>
+ </div>
+ <div class="vbody">
+  <div class="vimg" id="vImgPane">
+   <div class="vimg-inner" id="vImgInner"><img id="vImg" alt=""><div id="vBoxes"></div><div id="vHl"></div></div>
+  </div>
+  <div class="vtext" id="vText" aria-label="Prepoznati tekst stranice"></div>
+ </div>
+</div>
+
+<!-- upute -->
+<dialog id="info" aria-labelledby="infoTitle">
+ <div class="dhead"><h2 id="infoTitle">Kako pretraživati</h2><button type="button" class="ghost sm" id="infoClose" aria-label="Zatvori">✕</button></div>
+ <div class="dbody">
+  <h3>Preciznost</h3>
+  <ul>
+   <li><strong>Točno</strong>: riječ točno kako je otisnuta (velika i mala slova nisu bitna).</li>
+   <li><strong>Oblici i pravopis</strong>: i drugi oblici (<code>Krapina</code> → Krapini, Krapinu), sa i bez kvačica
+    (<code>Varazdin</code> → Varaždin) te stari pravopis (<code>vjesnik</code> → viestnik, <code>društvo</code> → družtvo,
+    <code>općina</code> → obćina, <code>đ</code> → dj, gj). Kod Vitezovića i staro pravopisje: <code>svijet</code> → szviet,
+    <code>početak</code> → pocsetak, <code>kralj</code> → kraly, <code>Židovski</code> → Shidovfki (dugo ſ OCR čita kao f).</li>
+   <li><strong>Tolerantno</strong>: i riječi koje je OCR vjerojatno krivo pročitao (<code>vjesnik</code> → virstnik).</li>
+   <li><strong>Slobodno</strong>: i općenito slične riječi te pojam unutar spojenih riječi (<code>Remus</code> → iRemus). Najviše promašaja.</li>
+  </ul>
+  <div class="legend"><span><mark class="t0">točno</mark></span><span><mark class="t1">oblik / pravopis</mark></span><span><mark class="t2">moguća OCR greška</mark></span><span><mark class="t3">približno</mark></span></div>
+  <h3>Posebni znakovi</h3>
+  <ul>
+   <li><code>krap*</code>: sve riječi koje počinju s „krap”; <code>kr?pina</code>: jedno bilo koje slovo.</li>
+   <li><code>"Gajev dom"</code>: riječi točno tim redom.</li>
+   <li><code>Gaj Krapina</code>: sve riječi blizu jedna drugoj (najviše 30 riječi razmaka), ili bilo gdje na stranici ako je to uključeno.</li>
+  </ul>
+  <h3>Pregled stranice</h3>
+  <p>Klik na isječak otvara snimku stranice s označenim riječima i cijeli prepoznati tekst stranice. Klik na redak teksta pokazuje ga na snimci i obrnuto.
+   Strelice ← → listaju knjigu, + i − povećavaju snimku. Za citiranje označite tekst u desnom stupcu i kliknite „Kopiraj ulomak”: kopira se ulomak s punim navodom izvora.</p>
+  <h3>Poveznice</h3>
+  <p>Adresa u pregledniku uvijek sadrži pretragu i otvorenu stranicu, pa je možete poslati ili spremiti.</p>
+ </div>
+</dialog>
+
+<div id="toast" class="toast" hidden role="status"></div>
+
+<script src="data/vitezovic_kronika_1696.js" defer></script>
+<script src="data/jankovic_pabirci_1898.js" defer></script>
+<script src="data/ortner_krapina_1899.js" defer></script>
+<script src="data/kronika_krapina_1.js" defer></script>
+<script src="pretraga.js" defer></script>
+<script src="aplikacija.js" defer></script>
+</body>
+</html>

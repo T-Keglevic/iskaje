@@ -1,0 +1,890 @@
+{
+"p001.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762907"
+},
+"p002.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762908"
+},
+"p003.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762909"
+},
+"p004.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762910"
+},
+"p005.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762911"
+},
+"p006.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762912"
+},
+"p007.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762913"
+},
+"p008.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762914"
+},
+"p009.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762915"
+},
+"p010.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762916"
+},
+"p011.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762917"
+},
+"p012.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762918"
+},
+"p013.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762919"
+},
+"p014.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762920"
+},
+"p015.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762921"
+},
+"p016.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762922"
+},
+"p017.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762923"
+},
+"p018.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762924"
+},
+"p019.jpg": {
+"p": "11",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762925"
+},
+"p020.jpg": {
+"p": "12",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762926"
+},
+"p021.jpg": {
+"p": "13",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762927"
+},
+"p022.jpg": {
+"p": "14",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762928"
+},
+"p023.jpg": {
+"p": "15",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762929"
+},
+"p024.jpg": {
+"p": "16",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762930"
+},
+"p025.jpg": {
+"p": "17",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762931"
+},
+"p026.jpg": {
+"p": "18",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762932"
+},
+"p027.jpg": {
+"p": "19",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762933"
+},
+"p028.jpg": {
+"p": "20",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762934"
+},
+"p029.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762935"
+},
+"p030.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762936"
+},
+"p031.jpg": {
+"p": "21",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762937"
+},
+"p032.jpg": {
+"p": "22",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762938"
+},
+"p033.jpg": {
+"p": "23",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762939"
+},
+"p034.jpg": {
+"p": "24",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762940"
+},
+"p035.jpg": {
+"p": "25",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762941"
+},
+"p036.jpg": {
+"p": "26",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762942"
+},
+"p037.jpg": {
+"p": "27",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762943"
+},
+"p038.jpg": {
+"p": "28",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762944"
+},
+"p039.jpg": {
+"p": "29",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762945"
+},
+"p040.jpg": {
+"p": "30",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762946"
+},
+"p041.jpg": {
+"p": "31",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762947"
+},
+"p042.jpg": {
+"p": "32",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762948"
+},
+"p043.jpg": {
+"p": "33",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762949"
+},
+"p044.jpg": {
+"p": "34",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762950"
+},
+"p045.jpg": {
+"p": "35",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762951"
+},
+"p046.jpg": {
+"p": "36",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762952"
+},
+"p047.jpg": {
+"p": "37",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762953"
+},
+"p048.jpg": {
+"p": "38",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762954"
+},
+"p049.jpg": {
+"p": "39",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762955"
+},
+"p050.jpg": {
+"p": "40",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762956"
+},
+"p051.jpg": {
+"p": "41",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762957"
+},
+"p052.jpg": {
+"p": "42",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762958"
+},
+"p053.jpg": {
+"p": "43",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762959"
+},
+"p054.jpg": {
+"p": "44",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762960"
+},
+"p055.jpg": {
+"p": "45",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762961"
+},
+"p056.jpg": {
+"p": "46",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762962"
+},
+"p057.jpg": {
+"p": "47",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762963"
+},
+"p058.jpg": {
+"p": "48",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762964"
+},
+"p059.jpg": {
+"p": "49",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762965"
+},
+"p060.jpg": {
+"p": "50",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762966"
+},
+"p061.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762967"
+},
+"p062.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762968"
+},
+"p063.jpg": {
+"p": "51",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762969"
+},
+"p064.jpg": {
+"p": "52",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762970"
+},
+"p065.jpg": {
+"p": "53",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762971"
+},
+"p066.jpg": {
+"p": "54",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762972"
+},
+"p067.jpg": {
+"p": "55",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762973"
+},
+"p068.jpg": {
+"p": "56",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762974"
+},
+"p069.jpg": {
+"p": "57",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762975"
+},
+"p070.jpg": {
+"p": "58",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762976"
+},
+"p071.jpg": {
+"p": "59",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762977"
+},
+"p072.jpg": {
+"p": "60",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762978"
+},
+"p073.jpg": {
+"p": "61",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762979"
+},
+"p074.jpg": {
+"p": "62",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762980"
+},
+"p075.jpg": {
+"p": "63",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762981"
+},
+"p076.jpg": {
+"p": "64",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762982"
+},
+"p077.jpg": {
+"p": "65",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762983"
+},
+"p078.jpg": {
+"p": "66",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762984"
+},
+"p079.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762985"
+},
+"p080.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762986"
+},
+"p081.jpg": {
+"p": "67",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762987"
+},
+"p082.jpg": {
+"p": "68",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762988"
+},
+"p083.jpg": {
+"p": "69",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762989"
+},
+"p084.jpg": {
+"p": "70",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762990"
+},
+"p085.jpg": {
+"p": "71",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762991"
+},
+"p086.jpg": {
+"p": "72",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762992"
+},
+"p087.jpg": {
+"p": "73",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762993"
+},
+"p088.jpg": {
+"p": "74",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762994"
+},
+"p089.jpg": {
+"p": "75",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762995"
+},
+"p090.jpg": {
+"p": "76",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762996"
+},
+"p091.jpg": {
+"p": "77",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762997"
+},
+"p092.jpg": {
+"p": "78",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762998"
+},
+"p093.jpg": {
+"p": "79",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4762999"
+},
+"p094.jpg": {
+"p": "80",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763000"
+},
+"p095.jpg": {
+"p": "81",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763001"
+},
+"p096.jpg": {
+"p": "82",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763002"
+},
+"p097.jpg": {
+"p": "83",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763003"
+},
+"p098.jpg": {
+"p": "84",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763004"
+},
+"p099.jpg": {
+"p": "85",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763005"
+},
+"p100.jpg": {
+"p": "86",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763006"
+},
+"p101.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763007"
+},
+"p102.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763008"
+},
+"p103.jpg": {
+"p": "87",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763009"
+},
+"p104.jpg": {
+"p": "88",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763010"
+},
+"p105.jpg": {
+"p": "89",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763011"
+},
+"p106.jpg": {
+"p": "90",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763012"
+},
+"p107.jpg": {
+"p": "91",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763013"
+},
+"p108.jpg": {
+"p": "92",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763014"
+},
+"p109.jpg": {
+"p": "93",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763015"
+},
+"p110.jpg": {
+"p": "94",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763016"
+},
+"p111.jpg": {
+"p": "95",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763017"
+},
+"p112.jpg": {
+"p": "96",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763018"
+},
+"p113.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763019"
+},
+"p114.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763020"
+},
+"p115.jpg": {
+"p": "97",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763021"
+},
+"p116.jpg": {
+"p": "98",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763022"
+},
+"p117.jpg": {
+"p": "99",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763023"
+},
+"p118.jpg": {
+"p": "100",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763024"
+},
+"p119.jpg": {
+"p": "101",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763025"
+},
+"p120.jpg": {
+"p": "102",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763026"
+},
+"p121.jpg": {
+"p": "103",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763027"
+},
+"p122.jpg": {
+"p": "104",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763028"
+},
+"p123.jpg": {
+"p": "105",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763029"
+},
+"p124.jpg": {
+"p": "106",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763030"
+},
+"p125.jpg": {
+"p": "107",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763031"
+},
+"p126.jpg": {
+"p": "108",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763032"
+},
+"p127.jpg": {
+"p": "109",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763033"
+},
+"p128.jpg": {
+"p": "110",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763034"
+},
+"p129.jpg": {
+"p": "111",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763035"
+},
+"p130.jpg": {
+"p": "112",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763036"
+},
+"p131.jpg": {
+"p": "113",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763037"
+},
+"p132.jpg": {
+"p": "114",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763038"
+},
+"p133.jpg": {
+"p": "115",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763039"
+},
+"p134.jpg": {
+"p": "116",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763040"
+},
+"p135.jpg": {
+"p": "117",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763041"
+},
+"p136.jpg": {
+"p": "118",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763042"
+},
+"p137.jpg": {
+"p": "119",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763043"
+},
+"p138.jpg": {
+"p": "120",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763044"
+},
+"p139.jpg": {
+"p": "121",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763045"
+},
+"p140.jpg": {
+"p": "122",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763046"
+},
+"p141.jpg": {
+"p": "123",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763047"
+},
+"p142.jpg": {
+"p": "124",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763048"
+},
+"p143.jpg": {
+"p": "125",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763049"
+},
+"p144.jpg": {
+"p": "126",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763050"
+},
+"p145.jpg": {
+"p": "127",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763051"
+},
+"p146.jpg": {
+"p": "128",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763052"
+},
+"p147.jpg": {
+"p": "129",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763053"
+},
+"p148.jpg": {
+"p": "130",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763054"
+},
+"p149.jpg": {
+"p": "131",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763055"
+},
+"p150.jpg": {
+"p": "132",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763056"
+},
+"p151.jpg": {
+"p": "133",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763057"
+},
+"p152.jpg": {
+"p": "134",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763058"
+},
+"p153.jpg": {
+"p": "135",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763059"
+},
+"p154.jpg": {
+"p": "136",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763060"
+},
+"p155.jpg": {
+"p": "137",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763061"
+},
+"p156.jpg": {
+"p": "138",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763062"
+},
+"p157.jpg": {
+"p": "139",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763063"
+},
+"p158.jpg": {
+"p": "140",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763064"
+},
+"p159.jpg": {
+"p": "141",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763065"
+},
+"p160.jpg": {
+"p": "142",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763066"
+},
+"p161.jpg": {
+"p": "143",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763067"
+},
+"p162.jpg": {
+"p": "144",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763068"
+},
+"p163.jpg": {
+"p": "145",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763069"
+},
+"p164.jpg": {
+"p": "146",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763070"
+},
+"p165.jpg": {
+"p": "147",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763071"
+},
+"p166.jpg": {
+"p": "148",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763072"
+},
+"p167.jpg": {
+"p": "149",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763073"
+},
+"p168.jpg": {
+"p": "150",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763074"
+},
+"p169.jpg": {
+"p": "151",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763075"
+},
+"p170.jpg": {
+"p": "152",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763076"
+},
+"p171.jpg": {
+"p": "153",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763077"
+},
+"p172.jpg": {
+"p": "154",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763078"
+},
+"p173.jpg": {
+"p": "155",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763079"
+},
+"p174.jpg": {
+"p": "156",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763080"
+},
+"p175.jpg": {
+"p": "157",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763081"
+},
+"p176.jpg": {
+"p": "158",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763082"
+},
+"p177.jpg": {
+"p": "159",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763083"
+},
+"p178.jpg": {
+"p": "160",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763084"
+},
+"p179.jpg": {
+"p": "161",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763085"
+},
+"p180.jpg": {
+"p": "162",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763086"
+},
+"p181.jpg": {
+"p": "163",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763087"
+},
+"p182.jpg": {
+"p": "164",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763088"
+},
+"p183.jpg": {
+"p": "165",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763089"
+},
+"p184.jpg": {
+"p": "166",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763090"
+},
+"p185.jpg": {
+"p": "167",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763091"
+},
+"p186.jpg": {
+"p": "168",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763092"
+},
+"p187.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763093"
+},
+"p188.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763094"
+},
+"p189.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763095"
+},
+"p190.jpg": {
+"p": "IV",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763096"
+},
+"p191.jpg": {
+"p": "V",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763097"
+},
+"p192.jpg": {
+"p": "VI",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763098"
+},
+"p193.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763099"
+},
+"p194.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763100"
+},
+"p195.jpg": {
+"p": "IX",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763101"
+},
+"p196.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763102"
+},
+"p197.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763103"
+},
+"p198.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763104"
+},
+"p199.jpg": {
+"p": "XIII",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763105"
+},
+"p200.jpg": {
+"p": "XIV",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763106"
+},
+"p201.jpg": {
+"p": "XV",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763107"
+},
+"p202.jpg": {
+"p": "XVI",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763108"
+},
+"p203.jpg": {
+"p": "XVII",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763109"
+},
+"p204.jpg": {
+"p": "XVIII",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763110"
+},
+"p205.jpg": {
+"p": "XIX",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763111"
+},
+"p206.jpg": {
+"p": "XX",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763112"
+},
+"p207.jpg": {
+"p": "XXI",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763113"
+},
+"p208.jpg": {
+"p": "XXII",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763114"
+},
+"p209.jpg": {
+"p": "XXIII",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763115"
+},
+"p210.jpg": {
+"p": "XXIV",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763116"
+},
+"p211.jpg": {
+"p": "XXV",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763117"
+},
+"p212.jpg": {
+"p": "XXVI",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763118"
+},
+"p213.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763119"
+},
+"p214.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763120"
+},
+"p215.jpg": {
+"p": "XXIX",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763121"
+},
+"p216.jpg": {
+"p": "XXX",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763122"
+},
+"p217.jpg": {
+"p": "XXXI",
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763123"
+},
+"p218.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763124"
+},
+"p219.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763125"
+},
+"p220.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763126"
+},
+"p221.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763127"
+},
+"p222.jpg": {
+"p": null,
+"url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=4763128"
+}
+}

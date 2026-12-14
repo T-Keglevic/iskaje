@@ -1,0 +1,86 @@
+[
+  {
+    "id": "vitezovic",
+    "dir": "vitezovic_kronika_1696",
+    "naslov": "Kronika aliti szpomen vsega szvieta vikov",
+    "kratko": "Kronika aliti szpomen",
+    "autor": "Pavao Ritter Vitezović",
+    "prezime": "Vitezović",
+    "godina": "1696",
+    "opis": "Zagreb, 1696. Kajkavski, staro pravopisje (sz = s, cs = č, ly = lj; dugo ſ OCR čita kao f).",
+    "staro": true,
+    "boja": "#a8740f",
+    "izvor": {
+      "naziv": "Digitalne zbirke NSK (javno dobro)",
+      "url": "https://digitalna.nsk.hr/?pr=i&id=11819"
+    },
+    "citat": "Vitezović, P. R. (1696). Kronika aliti szpomen vsega szvieta vikov. Zagreb, {str}.",
+    "ocr": {
+      "vrsta": "tsv",
+      "opis": "Tesseract 5 (hrv, tessdata_best), skenovi izravnani i povećani 2×; prosinac 2026."
+    }
+  },
+  {
+    "id": "jankovic",
+    "dir": "jankovic_pabirci_1898",
+    "naslov": "Pabirci po povjesti Županije varaždinske",
+    "kratko": "Pabirci po povjesti",
+    "autor": "Julije Janković",
+    "prezime": "Janković",
+    "godina": "1898",
+    "opis": "Varaždin: vlastita naklada, 1898. Uključuje Zagorje (Krapina, Lobor, Trakošćan…).",
+    "staro": false,
+    "boja": "#1f3d7a",
+    "izvor": {
+      "naziv": "Digitalne zbirke NSK (javno dobro)",
+      "url": "https://digitalna.nsk.hr/?pr=i&id=670838"
+    },
+    "citat": "Janković, J. (1898). Pabirci po povjesti Županije varaždinske. Varaždin: vlastita naklada, {str}.",
+    "ocr": {
+      "vrsta": "tsv"
+    }
+  },
+  {
+    "id": "ortner",
+    "dir": "ortner_krapina_1899",
+    "naslov": "Povjest gradine i trgovišta Krapine",
+    "kratko": "Povjest Krapine",
+    "autor": "Stjepan Ortner",
+    "prezime": "Ortner",
+    "godina": "1899",
+    "opis": "Zagreb: trgovište Krapina, 1899. Hrvatski, preporodni pravopis (povjest, rieka).",
+    "staro": false,
+    "boja": "#b3122e",
+    "izvor": {
+      "naziv": "Digitalne zbirke NSK (javno dobro)",
+      "url": "https://digitalna.nsk.hr/?pr=i&id=670155"
+    },
+    "citat": "Ortner, S. (1899). Povjest gradine i trgovišta Krapine. Zagreb: Trgovište Krapina, {str}.",
+    "ocr": {
+      "vrsta": "tsv"
+    }
+  },
+  {
+    "id": "kronika",
+    "dir": "kronika_krapina_1",
+    "naslov": "Kronika kotara Krapina, sv. 1",
+    "kratko": "Kronika kotara Krapina",
+    "autor": "A. Kozina",
+    "prezime": "Kozina",
+    "godina": "1960",
+    "opis": "Zbornik dokumenata: prijepis novinskih članaka (oko 1870.–1913.) u starom pravopisu, strojopis iz 1960. Fotografije iz 2016.",
+    "staro": false,
+    "boja": "#2f6b3a",
+    "izvor": {
+      "naziv": "Muzej Krapine i okolice",
+      "url": ""
+    },
+    "citat": "Kozina, A. (1960). Zbornik dokumenata: Kronika kotara Krapina, sv. 1, {str}. Krapina: Muzej Krapine i okolice.",
+    "zaglavlja": true,
+    "ocr": {
+      "vrsta": "linije",
+      "datoteka": "ocr_kronika/page_lines.json",
+      "opis": "Tesseract 5 (hrv+Latin), fotografije izravnane i povećane 2×; OCR v2, prosinac 2026."
+    }
+  }
+]
